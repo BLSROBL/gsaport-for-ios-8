@@ -1,0 +1,9 @@
+Package: com.local.gsaportsession
+Name: GSAPortSession
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Lets GSAPort also catch NSURLSession requests on iOS 8
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate, com.podpod123.gsaport, firmware (>= 8.0), firmware (<< 9.0)
