@@ -1,6 +1,6 @@
 // GSAPortSession
 // 1) GSAPort only registers its handler with +[NSURLProtocol registerClass:], which
-//    NSURLSession objects created from a configuration ignore. This tweak adds
+//    NSURLSession objects created from a configuration ignore. This tweak adds 
 //    GSAPort's handler class (GSAPortProtocol) to every new session configuration.
 // 2) NSURLSession hands request bodies over as an HTTPBodyStream, but GSAPort only
 //    reads HTTPBody (and crashed accountsd with "data parameter is nil").
